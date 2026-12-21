@@ -1,6 +1,6 @@
 # Présentation en 4 minutes : Effet domino
 
-Ordre choisi : le problème, le modèle et ses algorithmes sur les diapos, puis l'échec, la réussite et les résultats dans le jeu. Les chiffres de l'échec et de la réussite ont été obtenus en rejouant la mission dans le jeu avec `demo-domino.mjs`. Le bouton « Démo jury · Effet domino » lance toujours la même partie, donc les mêmes ordres donnent le même résultat.
+Ordre choisi : le problème, le modèle et ses algorithmes sur les diapos, avec une vidéo de l'échec au début et une vidéo de la réussite à la fin. Les chiffres de l'échec et de la réussite ont été obtenus en rejouant la mission dans le jeu avec `demo-domino.mjs`. Le bouton « Démo jury · Effet domino » lance toujours la même partie, donc les mêmes ordres donnent le même résultat.
 
 ## Avant de passer
 
@@ -48,29 +48,29 @@ L'idée à retenir : enlever les déchets d'abord, pomper avant que l'eau s'inst
 
 ## Script
 
-Dans `Presentation.html` : flèches pour changer de diapo, L pour passer en anglais, F pour le plein écran. La présentation ne contient aucun chiffre du jeu. L'échec, la réussite et les résultats se montrent ensuite dans le jeu.
+Dans `Presentation.html` : flèches pour changer de diapo, L pour passer en anglais, F pour le plein écran, V pour lancer la vidéo des diapos 1 et 14, Échap pour la fermer. La présentation ne contient aucun chiffre du jeu. Les deux vidéos montrent le jeu : la première sans décision, la seconde avec les bonnes étapes. Le dossier `results/` doit rester à côté de `Presentation.html`.
 
 | Temps | Écran | Français | English |
 |---|---|---|---|
 | 0:00 | Diapo 1 | « Déchets, chaleur, incendies, inondations. Comment protéger une ville quand tout arrive en même temps ? » | "Waste, heat, fires, floods. How do you protect a city when everything strikes at once?" |
-| 0:08 | Diapo 2 | « Un caniveau bouché, une route sous l'eau, et l'ambulance n'arrive plus. Il faut savoir où agir en premier. » | "One blocked drain, one flooded road, and the ambulance cannot get through. We need to know where to act first." |
-| 0:20 | Diapo 3 | « Nous décrivons la ville par douze éléments : ce qui la compose, ce qui la fait changer, ce qui permet de décider. » | "We describe the city with twelve elements: what it is made of, what makes it change, what makes decisions possible." |
-| 0:32 | Diapo 4 | « Une équation donne l'état suivant à partir de l'état actuel, des décisions et du hasard. » | "One equation gives the next state from the current state, the decisions and chance." |
-| 0:42 | Diapo 5 | « L'eau et le feu avancent de case en case. C'est assez précis pour voir la rue coupée, assez rapide pour simuler beaucoup de futurs. » | "Water and fire move cell by cell: precise enough to see the street that is cut, fast enough to simulate many futures." |
-| 0:55 | Diapo 6 | « Quand le courant manque, un partage égal prive aussi l'hôpital. Nous servons par priorité. » | "When power is short, equal shares also starve the hospital. We serve by priority." |
-| 1:05 | Diapo 7 | « Pourquoi Dijkstra ? Un parcours en largeur compte les routes et ignore les bouchons. Dijkstra garantit le trajet le plus rapide. » | "Why Dijkstra? Breadth-first search counts roads and ignores traffic. Dijkstra guarantees the fastest trip." |
-| 1:20 | Diapo 8 | « Chaque équation nourrit la suivante. Une soustraction montre ce que rapporte un curage. » | "Each equation feeds the next. One subtraction shows what clearing a drain brings." |
-| 1:32 | Diapo 9 | « Une somme pondérée donnerait un prix à la vie. Nous comparons les vies d'abord. » | "A weighted sum would put a price on life. We compare lives first." |
-| 1:42 | Diapo 10 | « Le chaînage avant enchaîne les règles et explique chaque alerte. » | "Forward chaining links the rules and explains every alert." |
-| 1:52 | Diapo 11 | « Le glouton ne voit que le coup suivant. Le faisceau voit plus loin, mais pas assez. » | "Greedy only sees the next move. Beam search sees further, but still not far enough." |
-| 2:04 | Diapo 12 | « Monte-Carlo essaie chaque décision dans plusieurs futurs, avec la même pluie pour toutes. » | "Monte Carlo tries each decision in several futures, with the same rain for all." |
-| 2:19 | Diapo 13 | « BKT estime ce que la personne maîtrise, FSRS choisit quand réviser. » | "BKT estimates what the person has mastered, FSRS picks when to review." |
-| 2:29 | Diapo 14 | « Comprendre la chaîne, c'est savoir où la couper. Voyons-le. » | "Understand the chain, and you know where to break it. Let us see it." |
-| 2:35 | Onglet 1, Lecture ×4 sans ordre | « Personne ne décide. L'hôpital manque d'eau, puis la limite est dépassée : mission échouée. » | "Nobody decides. The hospital runs out of water, then the limit is passed: mission failed." |
-| 3:00 | Onglet 2, Lecture ×4 | « Même ville, même pluie, avec les bons ordres : déchets, pompes, eau potable, évacuation. » | "Same city, same rain, with the right orders: waste, pumps, drinking water, evacuation." |
-| 3:20 | Pendant la lecture | « Nous avons comparé cinq stratégies sur dix parties identiques. L'IA gagne les dix, les autres aucune. » | "We compared five strategies on ten identical games. The AI wins all ten, the others none." |
-| 3:40 | Écran de victoire | « Mission réussie. Merci. » | "Mission accomplished. Thank you." |
+| 0:08 | Diapo 1, bouton vidéo (30 s) | « Personne ne décide. Les déchets bouchent les caniveaux, l'eau monte, l'hôpital manque d'eau, et les pertes s'accumulent. » | "Nobody decides. Waste blocks the drains, water rises, the hospital runs out of water, and losses mount." |
+| 0:38 | Diapo 2 | « Un caniveau bouché, une route sous l'eau, et l'ambulance n'arrive plus. Il faut savoir où agir en premier. » | "One blocked drain, one flooded road, and the ambulance cannot get through. We need to know where to act first." |
+| 0:50 | Diapo 3 | « Nous décrivons la ville par douze éléments : ce qui la compose, ce qui la fait changer, ce qui permet de décider. » | "We describe the city with twelve elements: what it is made of, what makes it change, what makes decisions possible." |
+| 1:02 | Diapo 4 | « Une équation donne l'état suivant à partir de l'état actuel, des décisions et du hasard. » | "One equation gives the next state from the current state, the decisions and chance." |
+| 1:12 | Diapo 5 | « L'eau et le feu avancent de case en case. C'est assez précis pour voir la rue coupée, assez rapide pour simuler beaucoup de futurs. » | "Water and fire move cell by cell: precise enough to see the street that is cut, fast enough to simulate many futures." |
+| 1:25 | Diapo 6 | « Quand le courant manque, un partage égal prive aussi l'hôpital. Nous servons par priorité. » | "When power is short, equal shares also starve the hospital. We serve by priority." |
+| 1:35 | Diapo 7 | « Pourquoi Dijkstra ? Un parcours en largeur compte les routes et ignore les bouchons. Dijkstra garantit le trajet le plus rapide. » | "Why Dijkstra? Breadth-first search counts roads and ignores traffic. Dijkstra guarantees the fastest trip." |
+| 1:50 | Diapo 8 | « Chaque équation nourrit la suivante. Une soustraction montre ce que rapporte un curage. » | "Each equation feeds the next. One subtraction shows what clearing a drain brings." |
+| 2:02 | Diapo 9 | « Une somme pondérée donnerait un prix à la vie. Nous comparons les vies d'abord. » | "A weighted sum would put a price on life. We compare lives first." |
+| 2:12 | Diapo 10 | « Le chaînage avant enchaîne les règles et explique chaque alerte. » | "Forward chaining links the rules and explains every alert." |
+| 2:22 | Diapo 11 | « Le glouton ne voit que le coup suivant. Le faisceau voit plus loin, mais pas assez. » | "Greedy only sees the next move. Beam search sees further, but still not far enough." |
+| 2:34 | Diapo 12 | « Monte-Carlo essaie chaque décision dans plusieurs futurs, avec la même pluie pour toutes. » | "Monte Carlo tries each decision in several futures, with the same rain for all." |
+| 2:49 | Diapo 13 | « BKT estime ce que la personne maîtrise, FSRS choisit quand réviser. » | "BKT estimates what the person has mastered, FSRS picks when to review." |
+| 2:59 | Diapo 14 | « Comprendre la chaîne, c'est savoir où la couper. Voyons-le. » | "Understand the chain, and you know where to break it. Let us see it." |
+| 3:05 | Diapo 14, bouton vidéo (37 s) | « Même ville, même pluie. On enlève les déchets, on pompe tôt, on livre de l'eau potable, on évacue. » | "Same city, same rain. We remove waste, pump early, deliver drinking water, evacuate." |
+| 3:25 | Pendant la vidéo | « Nous avons comparé cinq stratégies sur dix parties identiques. L'IA gagne les dix, les autres aucune. » | "We compared five strategies on ten identical games. The AI wins all ten, the others none." |
+| 3:45 | Fin de la vidéo | « La ville est protégée. Merci. » | "The city is protected. Thank you." |
 
 Le règlement demande de déclarer les assistants IA. Ils ne figurent plus sur les diapos : ils sont dans le `README.md`, et il faut le dire si le jury pose la question (Codex et Claude Code pour le code, Gemini pour l'image de la ville).
 
-En secours : `results/domino-echec.mp4` et `results/domino-victoire.mp4`. Les questions probables du jury sont à la fin de `docs/demo.md`.
+Pour montrer le jeu en direct, remplacer la seconde vidéo par l'onglet 2 en Lecture ×4. Les questions probables du jury sont à la fin de `docs/demo.md`.
