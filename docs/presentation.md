@@ -1,10 +1,10 @@
 # Présentation en 4 minutes : Effet domino
 
-Ordre choisi : l'échec, le contexte, les formules, la réussite, les résultats. Les chiffres de l'échec et de la réussite ont été obtenus en rejouant la mission dans le jeu avec `demo-domino.mjs`. Le bouton « Démo jury · Effet domino » lance toujours la même partie, donc les mêmes ordres donnent le même résultat.
+Ordre choisi : le problème, le modèle et ses algorithmes sur les diapos, puis l'échec, la réussite et les résultats dans le jeu. Les chiffres de l'échec et de la réussite ont été obtenus en rejouant la mission dans le jeu avec `demo-domino.mjs`. Le bouton « Démo jury · Effet domino » lance toujours la même partie, donc les mêmes ordres donnent le même résultat.
 
 ## Avant de passer
 
-1. Onglet 1 : `RESILIA.html`, sur l'accueil.
+1. Onglet 1 : `RESILIA.html`, « Démo jury · Effet domino », vitesse sur ×4, sans donner d'ordre.
 2. Onglet 2 : `RESILIA.html`, « Démo jury · Effet domino ». Jouer la recette ci-dessous jusqu'à 10 h 15, régler la vitesse sur ×4 et s'arrêter là. Ne pas recharger cet onglet.
 3. Onglet 3 : `Presentation.html`. Les flèches du clavier changent de diapo.
 
@@ -48,20 +48,29 @@ L'idée à retenir : enlever les déchets d'abord, pomper avant que l'eau s'inst
 
 ## Script
 
-Dans `Presentation.html` : flèches pour changer de diapo, L pour passer en anglais, F pour le plein écran.
+Dans `Presentation.html` : flèches pour changer de diapo, L pour passer en anglais, F pour le plein écran. La présentation ne contient aucun chiffre du jeu. L'échec, la réussite et les résultats se montrent ensuite dans le jeu.
 
 | Temps | Écran | Français | English |
 |---|---|---|---|
-| 0:00 | Diapo 1, puis onglet 1 en Lecture ×4 sans ordre | « Il est 7 h, la pluie arrive. Regardez si personne ne décide. À 9 h, l'hôpital manque d'eau. À 10 h 45, 77 morts : c'est perdu. » | "It is 7 a.m. and rain is coming. Watch what happens if nobody decides. By 9, the hospital runs out of water. By 10:45, 77 deaths: we lost." |
-| 0:35 | Diapo 2 | « À Douala, les déchets bouchent les caniveaux. Notre ville tient dans une équation : l'état, vos ordres et le hasard donnent l'état suivant. » | "In Douala, waste blocks the drains. Our city fits in one equation: the state, your orders and chance give the next state." |
-| 0:50 | Diapo 3 | « Chaque ambulance suit le chemin le plus rapide, calculé par Dijkstra. Ici, trois tours. Deux heures quarante-cinq plus tard, l'eau a coupé les deux routes. » | "Each ambulance takes the fastest route, found with Dijkstra's algorithm. Here, three turns. Two hours and forty-five minutes later, water has cut both roads." |
-| 1:10 | Diapo 4 | « Les déchets bouchent, le drain faiblit, l'eau monte, la route ferme, le danger s'accumule. Chaque équation nourrit la suivante. » | "Waste blocks, the drain weakens, water rises, the road closes, danger builds up. Each equation feeds the next." |
-| 1:30 | Diapo 5 | « Un curage à 35 crédits, et le drain évacue 7,5 fois plus. Il suffit d'une soustraction pour le prouver. » | "One clearing for 35 credits, and the drain removes 7.5 times more. A subtraction is enough to prove it." |
-| 1:45 | Diapo 6 | « Pour comparer deux stratégies, on regarde d'abord les décès. L'argent passe en dernier. » | "To compare two strategies, we look at deaths first. Money comes last." |
-| 1:55 | Diapo 7 | « Première intelligence : onze règles qui s'enchaînent et qui expliquent leur conseil. Seules, elles perdent. » | "First intelligence: eleven rules that chain together and explain their advice. Alone, they lose." |
-| 2:10 | Diapo 8 | « Seconde intelligence : chaque choix est simulé dans plusieurs futurs, avec la même pluie. On garde celui qui sauve le plus de vies. » | "Second intelligence: each choice is simulated in several futures, with the same rain. We keep the one that saves the most lives." |
-| 2:35 | Diapo 9, puis onglet 2 en Lecture ×4 | « Même ville, même pluie. Déchets, pompes, eau potable, évacuation. 25 morts au lieu de 2 450 : mission réussie. » | "Same city, same rain. Waste, pumps, drinking water, evacuation. 25 deaths instead of 2,450: mission accomplished." |
-| 3:15 | Diapo 10 | « Sur dix autres parties, notre IA gagne tout, avec 7 décès en moyenne. Le glouton perd tout, avec 333. » | "Over ten other games, our AI wins them all, with 7 deaths on average. The greedy policy loses them all, with 333." |
-| 3:35 | Diapo 11 | Chacun dit ce qu'il a fait, puis une limite et la suite. | Each member says what they did, then one limit and the next step. |
+| 0:00 | Diapo 1 | « Déchets, chaleur, incendies, inondations. Comment protéger une ville quand tout arrive en même temps ? » | "Waste, heat, fires, floods. How do you protect a city when everything strikes at once?" |
+| 0:08 | Diapo 2 | « Un caniveau bouché, une route sous l'eau, et l'ambulance n'arrive plus. Il faut savoir où agir en premier. » | "One blocked drain, one flooded road, and the ambulance cannot get through. We need to know where to act first." |
+| 0:20 | Diapo 3 | « Nous décrivons la ville par douze éléments : ce qui la compose, ce qui la fait changer, ce qui permet de décider. » | "We describe the city with twelve elements: what it is made of, what makes it change, what makes decisions possible." |
+| 0:32 | Diapo 4 | « Une équation donne l'état suivant à partir de l'état actuel, des décisions et du hasard. » | "One equation gives the next state from the current state, the decisions and chance." |
+| 0:42 | Diapo 5 | « L'eau et le feu avancent de case en case. C'est assez précis pour voir la rue coupée, assez rapide pour simuler beaucoup de futurs. » | "Water and fire move cell by cell: precise enough to see the street that is cut, fast enough to simulate many futures." |
+| 0:55 | Diapo 6 | « Quand le courant manque, un partage égal prive aussi l'hôpital. Nous servons par priorité. » | "When power is short, equal shares also starve the hospital. We serve by priority." |
+| 1:05 | Diapo 7 | « Pourquoi Dijkstra ? Un parcours en largeur compte les routes et ignore les bouchons. Dijkstra garantit le trajet le plus rapide. » | "Why Dijkstra? Breadth-first search counts roads and ignores traffic. Dijkstra guarantees the fastest trip." |
+| 1:20 | Diapo 8 | « Chaque équation nourrit la suivante. Une soustraction montre ce que rapporte un curage. » | "Each equation feeds the next. One subtraction shows what clearing a drain brings." |
+| 1:32 | Diapo 9 | « Une somme pondérée donnerait un prix à la vie. Nous comparons les vies d'abord. » | "A weighted sum would put a price on life. We compare lives first." |
+| 1:42 | Diapo 10 | « Le chaînage avant enchaîne les règles et explique chaque alerte. » | "Forward chaining links the rules and explains every alert." |
+| 1:52 | Diapo 11 | « Le glouton ne voit que le coup suivant. Le faisceau voit plus loin, mais pas assez. » | "Greedy only sees the next move. Beam search sees further, but still not far enough." |
+| 2:04 | Diapo 12 | « Monte-Carlo essaie chaque décision dans plusieurs futurs, avec la même pluie pour toutes. » | "Monte Carlo tries each decision in several futures, with the same rain for all." |
+| 2:19 | Diapo 13 | « BKT estime ce que la personne maîtrise, FSRS choisit quand réviser. » | "BKT estimates what the person has mastered, FSRS picks when to review." |
+| 2:29 | Diapo 14 | « Comprendre la chaîne, c'est savoir où la couper. Voyons-le. » | "Understand the chain, and you know where to break it. Let us see it." |
+| 2:35 | Onglet 1, Lecture ×4 sans ordre | « Personne ne décide. L'hôpital manque d'eau, puis la limite est dépassée : mission échouée. » | "Nobody decides. The hospital runs out of water, then the limit is passed: mission failed." |
+| 3:00 | Onglet 2, Lecture ×4 | « Même ville, même pluie, avec les bons ordres : déchets, pompes, eau potable, évacuation. » | "Same city, same rain, with the right orders: waste, pumps, drinking water, evacuation." |
+| 3:20 | Pendant la lecture | « Nous avons comparé cinq stratégies sur dix parties identiques. L'IA gagne les dix, les autres aucune. » | "We compared five strategies on ten identical games. The AI wins all ten, the others none." |
+| 3:40 | Écran de victoire | « Mission réussie. Merci. » | "Mission accomplished. Thank you." |
 
-Les deux annexes servent aux questions : la liste des algorithmes avec leur fichier, et le tuteur. En secours, `results/domino-echec.mp4` et `results/domino-victoire.mp4`. Les questions probables du jury sont à la fin de `docs/demo.md`.
+Le règlement demande de déclarer les assistants IA. Ils ne figurent plus sur les diapos : ils sont dans le `README.md`, et il faut le dire si le jury pose la question (Codex et Claude Code pour le code, Gemini pour l'image de la ville).
+
+En secours : `results/domino-echec.mp4` et `results/domino-victoire.mp4`. Les questions probables du jury sont à la fin de `docs/demo.md`.
