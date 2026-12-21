@@ -115,7 +115,9 @@ const pickCell = (x: number) => {
 // Sans accélération graphique, ou avec ?2d dans l'adresse, l'ancienne carte illustrée prend le relais.
 function openMap() {
   const fast = document.createElement("canvas").getContext("webgl2", { failIfMajorPerformanceCaveat: true });
-  if (!fast || location.search.includes("2d")) return city(canvas, pickCell);
+  const gpu = fast?.getExtension("WEBGL_debug_renderer_info");
+  const software = gpu && /swiftshader|llvmpipe|software/i.test(fast!.getParameter(gpu.UNMASKED_RENDERER_WEBGL));
+  if (!fast || (software && !location.search.includes("3d")) || location.search.includes("2d")) return city(canvas, pickCell);
   fast.getExtension("WEBGL_lose_context")?.loseContext();
   try {
     return scene3d(canvas, pickCell);
