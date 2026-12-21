@@ -95,8 +95,6 @@ Raw data: [evaluation.csv](results/evaluation.csv), [evaluation.md](results/eval
 | TypeScript, Playwright | Typing, Chrome tests | Apache 2.0 |
 | `ville.png` | Picture for the 2D fallback map, generated with Gemini | Google terms of use |
 
-The thinking is the team's: the problem, the scenario, the modelling and the design choices. AI assistants were used to generate the code and documents, and suggested some technical solutions that the team adopted.
-
 Coding assistants: OpenAI Codex wrote the first version of the game, tests and documentation. Claude Code wrote the 3D city (`world.ts`, `scene3d.ts`), the `rollout.ts` planner, the evaluation and the documentation update.
 
 ## Limits, risks and next steps
