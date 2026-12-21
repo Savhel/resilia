@@ -52,7 +52,7 @@ Dans `Presentation.html` : flèches pour changer de diapo, L pour passer en angl
 
 | Temps | Écran | Français | English |
 |---|---|---|---|
-| 0:00 | Diapo 1 | « Déchets, chaleur, incendies, inondations. Comment protéger une ville quand tout arrive en même temps ? » | "Waste, heat, fires, floods. How do you protect a city when everything strikes at once?" |
+| 0:00 | Diapo 1 | « Comment modéliser une ville en crise, où l'on décide avec peu de moyens et sans connaître l'avenir, et comment une IA peut-elle aider à mieux décider, en jouant et en apprenant ? » (résumé de la question affichée) | "How can we model a city in crisis, where we decide with few resources and an unknown future, and how can an AI help us decide better, through play and learning?" |
 | 0:08 | Diapo 1, bouton vidéo (30 s) | « Personne ne décide. Les déchets bouchent les caniveaux, l'eau monte, l'hôpital manque d'eau, et les pertes s'accumulent. » | "Nobody decides. Waste blocks the drains, water rises, the hospital runs out of water, and losses mount." |
 | 0:38 | Diapo 2 | « Un caniveau bouché, une route sous l'eau, et l'ambulance n'arrive plus. Il faut savoir où agir en premier. » | "One blocked drain, one flooded road, and the ambulance cannot get through. We need to know where to act first." |
 | 0:50 | Diapo 3 | « Nous décrivons la ville par douze éléments : ce qui la compose, ce qui la fait changer, ce qui permet de décider. » | "We describe the city with twelve elements: what it is made of, what makes it change, what makes decisions possible." |
