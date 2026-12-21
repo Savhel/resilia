@@ -31,6 +31,7 @@ import {
 import { resilient } from "./cascade";
 import { greedy, options, advise, describe, expert, lex, label } from "./ai";
 import { city } from "./map";
+import { scene3d } from "./scene3d";
 import {
   exercises,
   importProfile,
@@ -105,12 +106,27 @@ tool('home','House','Accueil');tool('help','BookOpen','Guide de jeu');tool('soun
 tool('grid','Grid3x3','Quadrillage');tool('plus','Plus','Zoom avant');tool('minus','Minus','Zoom arrière');tool('reset','LocateFixed','Recentrer')
 el('layer').insertAdjacentHTML('beforebegin',icon('Layers'))
 el('intro').innerHTML='<div class="kicker">'+icon('Radio')+' CAMEROUN &nbsp; / &nbsp; STRATÉGIE URBAINE</div><h1>RESILIA</h1><h2>Douze heures pour<br>protéger la ville.</h2><div class="brief">'+icon('Users')+'4 000 habitants <i></i>'+icon('Clock3')+'48 tours <i></i>'+icon('Route')+'2 ordres par tour</div>'
-const map = city(canvas, (x) => {
+const pickCell = (x: number) => {
   p = x;
   vehicle = -1;
   path = [];
   if (playing) panel();
-});
+};
+// Sans accélération graphique, ou avec ?2d dans l'adresse, l'ancienne carte illustrée prend le relais.
+function openMap() {
+  const fast = document.createElement("canvas").getContext("webgl2", { failIfMajorPerformanceCaveat: true });
+  if (!fast || location.search.includes("2d")) return city(canvas, pickCell);
+  fast.getExtension("WEBGL_lose_context")?.loseContext();
+  try {
+    return scene3d(canvas, pickCell);
+  } catch (error) {
+    console.info("Vue 3D indisponible, carte 2D utilisée", error);
+    const flat = canvas.cloneNode() as HTMLCanvasElement;
+    canvas.replaceWith(flat);
+    return city(flat, pickCell);
+  }
+}
+const map = openMap();
 setInterval(() => map.draw(s, p, val("layer"), path, grid), 50);
 click("grid", () => {grid=!grid;el("grid").classList.toggle("active",grid)});
 click("reset", () => map.scale(1));

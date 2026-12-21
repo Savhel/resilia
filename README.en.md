@@ -8,7 +8,7 @@ In Douala, drains blocked by waste make floods worse. RESILIA puts the player in
 
 Double-click `RESILIA.html` to open it in Chrome. The whole game is in that file and runs offline. The interface is in French.
 
-- Mouse: click a district, pick an action, then confirm. Scroll to zoom, drag to move the map.
+- Mouse: click a district, pick an action, then confirm. Scroll to zoom, drag to move the view, right-drag to rotate around the city.
 - Keyboard: arrows to browse the map, Enter to confirm, Escape to cancel, Space to pause.
 - At most two orders per 15-minute turn, from 6:00 to 18:00 (48 turns).
 - A mission is won with 40 deaths or fewer and every objective met. Ranks go from S to D, and D is a loss.
@@ -36,7 +36,10 @@ See the [diagram and turn sequence](docs/architecture.md) (in French).
 | `rollout.ts` | Planner for missions A to H and ACG |
 | `cascade.ts` | Planner for mission X |
 | `worker.ts` | Runs the AI in the background |
-| `main.ts`, `map.ts` | Interface and map |
+| `main.ts` | Interface and game flow |
+| `world.ts` | 3D city: terrain, roads, canals, buildings |
+| `scene3d.ts` | Water, fire, waste, rain, vehicles, camera |
+| `map.ts` | 2D fallback map, without graphics acceleration |
 | `tutor.ts` | Academy mode: skill tracking and reviews |
 | `evaluate.ts` | Evaluation |
 
@@ -75,24 +78,26 @@ Raw data: [evaluation.csv](results/evaluation.csv), [evaluation.md](results/eval
 ## Team
 
 - Savio Tsafack Fotso: simulation and AI (`engine.ts`, `ai.ts`, `rollout.ts`, `cascade.ts`)
-- Christian Voukeng Djiokeng: interface, tests and evaluation (`main.ts`, `map.ts`, `test.ts`, `evaluate.ts`)
+- Christian Voukeng Djiokeng: interface, tests and evaluation (`main.ts`, `world.ts`, `scene3d.ts`, `map.ts`, `test.ts`, `evaluate.ts`)
 
 ## Reuse
 
 | Item | Use | Licence |
 |---|---|---|
 | ts-fsrs 5.4.2 | Review scheduling | [MIT](docs/LICENCE-ts-fsrs.txt) |
+| Three.js 0.188.0 | 3D rendering | MIT |
 | Lucide 1.94.0 | Icons | ISC |
 | Manrope, Barlow Condensed (Fontsource) | Fonts | OFL 1.1 |
 | Vite, tsx, Prettier, Node types | Development tools | MIT |
 | TypeScript, Playwright | Typing, Chrome tests | Apache 2.0 |
-| `ville.png` | City picture, generated with Gemini | Google terms of use |
+| `ville.png` | Picture for the 2D fallback map, generated with Gemini | Google terms of use |
 
-Coding assistants: OpenAI Codex wrote the first version of the game, tests and documentation. Claude Code wrote the `rollout.ts` planner, the evaluation and the documentation update.
+Coding assistants: OpenAI Codex wrote the first version of the game, tests and documentation. Claude Code wrote the 3D city (`world.ts`, `scene3d.ts`), the `rollout.ts` planner, the evaluation and the documentation update.
 
 ## Limits, risks and next steps
 
 - The city's figures are invented. The game must not be used to run real rescue operations.
+- The 3D view enlarges water height and waste so they can be seen. Exact values are in the right-hand panel.
 - The evaluation covers standard difficulty, with 5 or 10 games per mission.
 - Players could follow the AI without thinking. The "Et si ?" (what if) screen therefore compares their choice with the advisor's.
 - Learning gains have not been measured with players.

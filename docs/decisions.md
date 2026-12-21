@@ -29,3 +29,12 @@ La première version cherchait en faisceau sur quatre tours, prolongés de deux 
 - Les trajets sont mémorisés pendant la lecture d'un état. Les candidats et les décisions sont restés identiques à ceux de l'ancien moteur sur 960 états comparés.
 - Le temps de réflexion passe de 220 à 400 ms, parce qu'à 220 ms Chrome terminait parfois une seule simulation et l'explication n'avait rien à comparer.
 - B et G se jouent par défaut dans leur variante v1. Aucune politique essayée ne gagne leurs versions d'origine, accessibles en décochant la case.
+
+## Vue 3D
+
+La première interface posait des rectangles colorés sur une image. La ville est maintenant construite en 3D avec Three.js, à partir des altitudes et des réseaux de city.json. `scene3d.ts` lit l'état du moteur et n'écrit rien dedans : les règles et les mesures ne dépendent pas de l'affichage.
+
+- La nappe d'eau suit les hauteurs calculées pour chaque cellule. Un mètre d'eau occupe 1,7 unité 3D alors qu'une cellule de 50 m en mesure une : la hauteur est agrandie 85 fois, sinon la crue serait invisible.
+- Les tas de déchets suivent la masse en rue du quartier, et les bouchons des canaux suivent son obstruction.
+- Les flammes et la fumée suivent l'intensité du feu par cellule. Les bâtiments des cellules brûlées restent noirs.
+- Le jeu baisse la définition si l'affichage ralentit, et revient à la carte 2D si le navigateur n'a pas d'accélération graphique.

@@ -355,3 +355,14 @@ dialog::backdrop{backdrop-filter:blur(5px);background:#041120a1}
 #demo:hover{border-color:#466173}
 @media(max-width:1050px){.stat svg,.timeline,.stat b small{display:none}.stat b{font-size:16px}.brief{flex-wrap:wrap}}
 @media(max-width:900px){.welcome{overflow:auto}.welcome main{height:auto;min-height:100vh;flex-direction:column;padding:100px 16px 28px}.welcome aside{max-height:none;width:min(100%,460px)}.welcome #intro h1{font-size:80px;margin-bottom:10px}.welcome #intro h2{font-size:26px}.brief{margin:12px 0;font-size:12px}.brief i{display:none}.kicker{font-size:10px}main{display:block}header,footer{padding:8px;gap:5px}#metrics{order:5;width:100%;flex-basis:100%}#brand{margin-right:auto}#notice,#weather{display:none}nav{transform-origin:bottom right;right:5px;bottom:5px}#objectives{top:5px;left:5px;max-width:96%;padding:5px;font-size:12px}#objectives small{font-size:10px}footer .order{width:32%;font-size:12px}footer #go{padding:9px}aside{height:auto}}
+
+#labels{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+#labels[hidden]{display:none}
+#labels button{position:absolute;left:0;top:0;display:flex;align-items:center;gap:7px;padding:5px 10px;border-radius:9px;background:#081929e0;border:1px solid #ffffff4d;color:#fff;font-weight:700;font-size:13px;white-space:nowrap;pointer-events:auto;box-shadow:0 4px 14px #02131b99;will-change:transform}
+#labels svg{width:15px;height:15px}
+#labels small{font-size:11px;color:#8ff5df;font-weight:700}
+#labels small:empty{display:none}
+#labels .danger{border-color:#ff7056;color:#ffb3a3}
+#labels .danger small{color:#ffb3a3}
+#labels .chosen{background:#ffbe59;color:#111c29;border-color:#fff1be}
+#labels .chosen small{color:#5b2a10}

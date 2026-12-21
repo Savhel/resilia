@@ -14,7 +14,9 @@ flowchart TD
   D1 -->|copies et futurs partagés| E
   L -->|copies et futurs partagés| E
   W -->|identifiant de tour et conseil| M
-  M --> V[map.ts · Canvas 2D]
+  M --> V[scene3d.ts · vue 3D]
+  V --> WO[world.ts · décor Three.js]
+  M -.->|sans accélération| V2[map.ts · carte 2D]
   M --> T[tutor.ts · BKT et ts-fsrs]
   T --> D[(IndexedDB)]
   M -->|sauvegarde via tutor.store| D

@@ -1,13 +1,17 @@
 import { chromium } from "playwright";
 import { writeFileSync } from "node:fs";
 import assert from "node:assert/strict";
-let browser = await chromium.launch({ channel: "chrome" });
+let browser = await chromium.launch({
+  channel: "chrome",
+  // Vue 3D avec la carte graphique, même sans fenêtre visible.
+  args: ["--ignore-gpu-blocklist", "--use-angle=vulkan", "--enable-features=Vulkan"],
+});
 try {
   let page = await browser.newPage({ offline: true }),
     errors = [];
   page.setDefaultTimeout(10000);
   page.on("console", (m) => {
-    if (m.type() == "warning" || m.type() == "error") errors.push(m.text());
+    if ((m.type() == "warning" || m.type() == "error") && !m.text().includes("GPU stall due to ReadPixels")) errors.push(m.text());
   });
 
   page.on("pageerror", (e) => {
@@ -25,6 +29,8 @@ try {
   await page.goto(new URL("RESILIA.html", import.meta.url).href);
   await snap("accueil");
   await click("start");
+  assert.equal(await page.locator("#labels button").count(), 9, "La vue 3D doit être active");
+  await page.locator("#labels button").filter({ hasText: "Marché" }).click();
   await snap("commandement");
   let curer = page.locator("#orders button").filter({ hasText: "Curer" });
   await curer.click();

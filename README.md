@@ -8,7 +8,7 @@
 
 Ouvrir `RESILIA.html` par double-clic dans Chrome. Le jeu tient dans ce fichier et fonctionne sans Internet.
 
-- Souris : cliquer sur un quartier, choisir une intervention, puis valider. Molette pour zoomer, glisser pour déplacer la carte.
+- Souris : cliquer sur un quartier, choisir une intervention, puis valider. Molette pour zoomer, glisser pour déplacer la vue, clic droit pour tourner autour de la ville.
 - Clavier : flèches pour parcourir la carte, Entrée pour valider, Échap pour annuler, Espace pour la pause.
 - Deux ordres au maximum par tour de 15 minutes, de 6 h à 18 h, soit 48 tours.
 - La mission est gagnée avec 40 décès au plus et tous ses objectifs atteints. Le rang va de S à D, et D est une défaite.
@@ -36,7 +36,10 @@ Le [diagramme et le déroulement d'un tour](docs/architecture.md) sont dans docs
 | `rollout.ts` | Planificateur des missions A à H et ACG |
 | `cascade.ts` | Planificateur de la mission X |
 | `worker.ts` | Calcul de l'IA en arrière-plan |
-| `main.ts`, `map.ts` | Interface et carte |
+| `main.ts` | Interface et déroulement des parties |
+| `world.ts` | Ville 3D : relief, routes, canaux, bâtiments |
+| `scene3d.ts` | Eau, feu, déchets, pluie, véhicules, caméra |
+| `map.ts` | Carte 2D de secours, sans accélération graphique |
 | `tutor.ts` | Mode Académie : suivi des acquis et révisions |
 | `evaluate.ts` | Évaluation |
 
@@ -75,24 +78,26 @@ Mesures brutes : [evaluation.csv](results/evaluation.csv), [evaluation.md](resul
 ## Équipe
 
 - Savio Tsafack Fotso : simulation et IA (`engine.ts`, `ai.ts`, `rollout.ts`, `cascade.ts`)
-- Christian Voukeng Djiokeng : interface, tests et évaluation (`main.ts`, `map.ts`, `test.ts`, `evaluate.ts`)
+- Christian Voukeng Djiokeng : interface, tests et évaluation (`main.ts`, `world.ts`, `scene3d.ts`, `map.ts`, `test.ts`, `evaluate.ts`)
 
 ## Réutilisation
 
 | Élément | Usage | Licence |
 |---|---|---|
 | ts-fsrs 5.4.2 | Calendrier des révisions | [MIT](docs/LICENCE-ts-fsrs.txt) |
+| Three.js 0.188.0 | Rendu 3D | MIT |
 | Lucide 1.94.0 | Icônes | ISC |
 | Manrope, Barlow Condensed (Fontsource) | Polices | OFL 1.1 |
 | Vite, tsx, Prettier, types Node | Outils de développement | MIT |
 | TypeScript, Playwright | Typage, tests dans Chrome | Apache 2.0 |
-| `ville.png` | Image de la ville, générée avec Gemini | Conditions d'utilisation de Google |
+| `ville.png` | Image de la carte 2D de secours, générée avec Gemini | Conditions d'utilisation de Google |
 
-Assistants de programmation : OpenAI Codex a écrit la première version du jeu, des tests et de la documentation. Claude Code a écrit le planificateur `rollout.ts`, l'évaluation et la mise à jour de la documentation.
+Assistants de programmation : OpenAI Codex a écrit la première version du jeu, des tests et de la documentation. Claude Code a écrit la ville 3D (`world.ts`, `scene3d.ts`), le planificateur `rollout.ts`, l'évaluation et la mise à jour de la documentation.
 
 ## Limites, risques et suite
 
 - Les chiffres de la ville sont inventés. Le jeu ne doit pas servir à conduire de vrais secours.
+- La vue 3D agrandit la hauteur de l'eau et la taille des déchets pour qu'on les voie. Les valeurs exactes sont dans le panneau de droite.
 - L'évaluation porte sur la difficulté standard, avec 5 ou 10 parties par mission.
 - Un joueur peut suivre l'IA sans réfléchir. L'écran « Et si ? » compare donc son choix à celui du conseiller.
 - Les gains d'apprentissage n'ont pas été mesurés auprès de joueurs.
