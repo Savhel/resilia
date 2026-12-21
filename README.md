@@ -42,6 +42,7 @@ Le [diagramme et le déroulement d'un tour](docs/architecture.md) sont dans docs
 | `map.ts` | Carte 2D de secours, sans accélération graphique |
 | `tutor.ts` | Mode Académie : suivi des acquis et révisions |
 | `evaluate.ts` | Évaluation |
+| `Presentation.html` | Diapos, avec le [script de 4 minutes](docs/presentation.md) |
 
 ## Composant d'IA
 
@@ -87,6 +88,7 @@ Mesures brutes : [evaluation.csv](results/evaluation.csv), [evaluation.md](resul
 | ts-fsrs 5.4.2 | Calendrier des révisions | [MIT](docs/LICENCE-ts-fsrs.txt) |
 | Three.js 0.188.0 | Rendu 3D | MIT |
 | Lucide 1.94.0 | Icônes | ISC |
+| KaTeX | Formules des diapos | MIT |
 | Manrope, Barlow Condensed (Fontsource) | Polices | OFL 1.1 |
 | Vite, tsx, Prettier, types Node | Outils de développement | MIT |
 | TypeScript, Playwright | Typage, tests dans Chrome | Apache 2.0 |

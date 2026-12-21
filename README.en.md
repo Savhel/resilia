@@ -42,6 +42,7 @@ See the [diagram and turn sequence](docs/architecture.md) (in French).
 | `map.ts` | 2D fallback map, without graphics acceleration |
 | `tutor.ts` | Academy mode: skill tracking and reviews |
 | `evaluate.ts` | Evaluation |
+| `Presentation.html` | Slides, with the [4-minute script](docs/presentation.md) |
 
 ## AI component
 
@@ -87,6 +88,7 @@ Raw data: [evaluation.csv](results/evaluation.csv), [evaluation.md](results/eval
 | ts-fsrs 5.4.2 | Review scheduling | [MIT](docs/LICENCE-ts-fsrs.txt) |
 | Three.js 0.188.0 | 3D rendering | MIT |
 | Lucide 1.94.0 | Icons | ISC |
+| KaTeX | Formulas in the slides | MIT |
 | Manrope, Barlow Condensed (Fontsource) | Fonts | OFL 1.1 |
 | Vite, tsx, Prettier, Node types | Development tools | MIT |
 | TypeScript, Playwright | Typing, Chrome tests | Apache 2.0 |

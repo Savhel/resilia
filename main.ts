@@ -260,7 +260,7 @@ function home() {
           "wide",
         )
       : "") +
-    btn("demo", icon("Play")+"Démo jury · X à 07 h", "wide")+btn("chainDemo",icon("Flame")+"Déchets · feu · crue","wide");
+    btn("demo", icon("Play")+"Démo jury · Effet domino", "wide")+btn("chainDemo",icon("Flame")+"Démo 3D · Déchets, feu et crue","wide");
   foot.innerHTML =
     "<b>06 h 00 — 18 h 00</b> · 48 tours de 15 minutes · Simulation fictive inspirée du Cameroun";
   el("mission").onchange = () => {

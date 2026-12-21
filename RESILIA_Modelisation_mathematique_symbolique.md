@@ -739,6 +739,18 @@ $$
 
 L’agent recommande la première décision de $\mathbf a^\star$. Au tour suivant, il recommence avec la situation réellement observée. C’est la planification à horizon glissant. Une séquence éliminée tôt aurait pu devenir meilleure plus tard. La méthode ne garantit donc pas l’optimum global.
 
+### 10.4 Planification par déroulement
+
+La version livrée du jeu remplace la recherche en faisceau par un déroulement (*rollout*). Soient $\mathcal A_0(S_t)$ quelques premiers choix, proposés par les règles et par le glouton, et $\mu$ une stratégie de base qui joue les tours suivants. Pour chaque premier choix $a$,
+
+$$
+\widehat J_h(a,\mu)=\frac1N\sum_{n=1}^{N}J_h\big(S_t,\,a,\,\mu,\,\xi^{(n)}\big),
+\qquad
+a_t^\star\in\arg\min_{a\in\mathcal A_0(S_t),\,\mu}^{\rm lex}\widehat J_h(a,\mu).
+$$
+
+L'horizon $h$ doit dépasser le délai au bout duquel un patient sans soins meurt. Sinon, la simulation s'arrête avant d'avoir compté les décès causés par la décision. Le classement place les objectifs manqués juste après les décès.
+
 ## 11. Modélisation du jeu et du tuteur intelligent
 
 ### 11.1 Qu’est-ce qu’un scénario ?
