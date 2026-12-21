@@ -42,6 +42,7 @@ See the [diagram and turn sequence](docs/architecture.md) (in French).
 | `map.ts` | 2D fallback map, without graphics acceleration |
 | `tutor.ts` | Academy mode: skill tracking and reviews |
 | `evaluate.ts` | Evaluation |
+| `docs/concept-card.md` | [Concept card](docs/concept-card.md) |
 | `Presentation.html` | Slides, with the [4-minute script](docs/presentation.md) |
 
 ## AI component
@@ -93,6 +94,8 @@ Raw data: [evaluation.csv](results/evaluation.csv), [evaluation.md](results/eval
 | Vite, tsx, Prettier, Node types | Development tools | MIT |
 | TypeScript, Playwright | Typing, Chrome tests | Apache 2.0 |
 | `ville.png` | Picture for the 2D fallback map, generated with Gemini | Google terms of use |
+
+The thinking is the team's: the problem, the scenario, the modelling and the design choices. AI assistants were used to generate the code and documents, and suggested some technical solutions that the team adopted.
 
 Coding assistants: OpenAI Codex wrote the first version of the game, tests and documentation. Claude Code wrote the 3D city (`world.ts`, `scene3d.ts`), the `rollout.ts` planner, the evaluation and the documentation update.
 

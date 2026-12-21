@@ -42,6 +42,7 @@ Le [diagramme et le déroulement d'un tour](docs/architecture.md) sont dans docs
 | `map.ts` | Carte 2D de secours, sans accélération graphique |
 | `tutor.ts` | Mode Académie : suivi des acquis et révisions |
 | `evaluate.ts` | Évaluation |
+| `docs/concept-card.md` | [Fiche du concept](docs/concept-card.md) |
 | `Presentation.html` | Diapos, avec le [script de 4 minutes](docs/presentation.md) |
 
 ## Composant d'IA
@@ -93,6 +94,8 @@ Mesures brutes : [evaluation.csv](results/evaluation.csv), [evaluation.md](resul
 | Vite, tsx, Prettier, types Node | Outils de développement | MIT |
 | TypeScript, Playwright | Typage, tests dans Chrome | Apache 2.0 |
 | `ville.png` | Image de la carte 2D de secours, générée avec Gemini | Conditions d'utilisation de Google |
+
+La réflexion vient de l'équipe : le problème, le scénario, la modélisation et les choix de conception. Les assistants d'IA ont servi à générer le code et les documents, et ont proposé certaines solutions techniques, que l'équipe a retenues.
 
 Assistants de programmation : OpenAI Codex a écrit la première version du jeu, des tests et de la documentation. Claude Code a écrit la ville 3D (`world.ts`, `scene3d.ts`), le planificateur `rollout.ts`, l'évaluation et la mise à jour de la documentation.
 
