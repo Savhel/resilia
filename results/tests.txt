@@ -1,0 +1,26 @@
+
+> test
+> node --import tsx test.ts
+
+OK Partition et registre
+OK Ordre des cellules, drainage plafonné et bilans complets
+OK Flux, drainage, fermeture, file
+OK Électricité, eau et lits
+OK Atomicité, affectation et unicité
+OK Fermeture sur trajet et reprise
+OK Priorité, réparation et déblaiement
+OK Collecte et tri
+OK Feu sans combustible et terrain déjà effondré
+OK Admission limite, soins et décès en transit
+OK BKT, horloge civile, idempotence et sélection
+OK Fermeture logique, conseil reproductible et repli
+OK Onze règles et fenêtre d’annonce
+OK Difficultés et causalité du terrain
+OK Cascade X et répétition des perturbations
+616 feuilles
+OK Exhaustif, trois interventions, quatre tours
+OK Relectures, invariants et résultats archivés
+OK Planificateur : ordres légaux, répétable, sans accès à la graine
+OK Planificateur : repli si le temps est écoulé
+OK Planificateur : D et H gagnées, là où l’horizon court échouait
+20 groupes validés

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>RESILIA · Poste de commandement</title
+  ><link rel="stylesheet" href="/style.css" />
+  <body>
+    <header>
+      <strong id="brand">RESILIA</strong>
+      <div id="metrics"></div>
+      <button id="help">Guide</button><button id="sound">Son ○</button
+      ><button id="home">Accueil</button>
+    </header>
+    <main>
+      <section>
+        <canvas
+          width="1920"
+          height="1296"
+          tabindex="0"
+          aria-label="Carte, flèches pour explorer"
+        ></canvas>
+        <div id="objectives"></div><div id="weather"></div><nav>
+          <select id="layer" aria-label="Couche">
+            <option value="Ville">Vue urbaine</option><option>Drainage</option><option>Déchets</option><option>Terrain</option>
+            <option>Risque</option>
+            <option>Trafic</option>
+            <option>Électricité</option>
+            <option>Potable</option></select
+          ><button id="grid">Grille</button><button id="plus">＋</button
+          ><button id="minus">−</button><button id="reset">Recentrer</button>
+        </nav>
+        <div id="notice" role="status"></div>
+      </section>
+      <div id="intro"></div><aside></aside>
+    </main>
+    <footer></footer>
+    <dialog></dialog>
+    <script type="module" src="/main.ts"></script>
+  </body>
+</html>

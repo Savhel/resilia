@@ -1,0 +1,27 @@
+{
+  "dependencies": {
+    "@fontsource-variable/manrope": "5.3.2",
+    "@fontsource/barlow-condensed": "5.3.1",
+    "@types/node": "20.19.43",
+    "lucide": "1.94.0",
+    "playwright": "1.66.1",
+    "prettier": "3.10.3",
+    "ts-fsrs": "5.4.2",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3",
+    "vite": "6.4.6"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build && node standalone.mjs",
+    "test": "node --import tsx test.ts",
+    "bench": "node --import tsx bench.ts",
+    "full": "node --import tsx bench.ts full",
+    "preview": "vite preview",
+    "browser": "node browser.mjs",
+    "traces": "node --import tsx traces.ts",
+    "audit-game": "node --import tsx audit.ts",
+    "evaluate": "node --import tsx evaluate.ts"
+  }
+}

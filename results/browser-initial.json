@@ -1,0 +1,52 @@
+{
+  "browser": "159.0.8154.108",
+  "offline": true,
+  "errors": [],
+  "measures": [
+    {
+      "mission": "A",
+      "elapsed": 340.8679579999989,
+      "report": "Conseil · Pomper · Marché + Évacuer · Marché → École\n\nR2 · Marché · R1, 136 assistés\nR2 · Marché · R1, 136 assistés\n\nPomper · Marché + Évacuer · Marché → École\n\n160 simulations · profondeur 1 · 292 ms · préfixes 8\n\nPlan évalué\n\nDécès estimés 0 (écart type 0) · déficit 0.6 · attente 0\n\nAlternative · Évacuer · Bas-fond → École\nDécès 0 · déficit 0.75 · attente 0 · pertes de service 0 contre 0 · coûts 40 contre 90\n\nPréparer ces ordresGarder mon choix\nFermer"
+    },
+    {
+      "mission": "B",
+      "elapsed": 368.1072920000006,
+      "report": "Conseil · Attendre\n\nAttendre\n\n192 simulations · profondeur 1 · 299 ms · préfixes 8\n\nPlan évalué\n\nDécès estimés 0 (écart type 0) · déficit 1 · attente 0\n\nAlternative · Prioriser · Collines\nDécès 0 · déficit 1 · attente 0 · pertes de service 0 contre 0 · coûts 5 contre 0\n\nPréparer ces ordresGarder mon choix\nFermer"
+    },
+    {
+      "mission": "C",
+      "elapsed": 344.09262500000114,
+      "report": "Conseil · Collecter · Gare + Collecter · Centre\n\nR4 · Gare · Rue 1800 kg\nR4 · Centre · Rue 1800 kg\n\nCollecter · Gare + Collecter · Centre\n\n123 simulations · profondeur 1 · 293 ms · préfixes 8\n\nPlan évalué\n\nDécès estimés 0 (écart type 0) · déficit 1.76 · attente 0\n\nAlternative · Collecter · Gare + Collecter · Marché\nDécès 0 · déficit 1.81 · attente 0 · pertes de service 0.06 contre 0.05 · coûts 70 contre 70\n\nPréparer ces ordresGarder mon choix\nFermer"
+    },
+    {
+      "mission": "D",
+      "elapsed": 343.24737500000265,
+      "report": "Conseil · Secourir · Centre\n\nR5 · Centre · 8 patients, marge 10 tours\n\nSecourir · Centre\n\n186 simulations · profondeur 1 · 293 ms · préfixes 8\n\nPlan évalué\n\nDécès estimés 0 (écart type 0) · déficit 1 · attente 12\n\nAlternative · Secourir · Centre + Prioriser · Collines\nDécès 0 · déficit 1 · attente 12 · pertes de service 0 contre 0 · coûts 35 contre 30\n\nPréparer ces ordresGarder mon choix\nFermer"
+    },
+    {
+      "mission": "E",
+      "elapsed": 367.74625000000015,
+      "report": "Conseil · Corridor · Gare → Centre + Corridor · Centre → Santé\n\nR6 · Gare · File 10, capacité 30\nR6 · Centre · File 10, capacité 30\n\nCorridor · Gare → Centre + Corridor · Centre → Santé\n\n256 simulations · profondeur 1 · 300 ms · préfixes 8\n\nPlan évalué\n\nDécès estimés 0 (écart type 0) · déficit 0 · attente 0\n\nAlternative · Corridor · Centre → Santé\nDécès 0 · déficit 0 · attente 0 · pertes de service 0.01 contre 0 · coûts 10 contre 20\n\nPréparer ces ordresGarder mon choix\nFermer"
+    },
+    {
+      "mission": "F",
+      "elapsed": 345.51124999999956,
+      "report": "Conseil · Attendre\n\nAttendre\n\n234 simulations · profondeur 1 · 293 ms · préfixes 8\n\nPlan évalué\n\nDécès estimés 0 (écart type 0) · déficit 0 · attente 0\n\nAlternative · Prioriser · Collines\nDécès 0 · déficit 0 · attente 0 · pertes de service 0 contre 0 · coûts 5 contre 0\n\nPréparer ces ordresGarder mon choix\nFermer"
+    },
+    {
+      "mission": "G",
+      "elapsed": 347.5583750000005,
+      "report": "Conseil · Éteindre · Marché + Corridor · Marché → Rive\n\nR8 · Marché · Feu 0.90\nR6 · Marché · File 10, capacité 0\n\nÉteindre · Marché + Corridor · Marché → Rive\n\n167 simulations · profondeur 1 · 292 ms · préfixes 8\n\nPlan évalué\n\nDécès estimés 0 (écart type 0) · déficit 1 · attente 0\n\nAlternative · Éteindre · Marché + Corridor · Rive → Marché\nDécès 0 · déficit 1 · attente 0 · pertes de service 0.01 contre 0.01 · coûts 55 contre 55 · Égalité\n\nPréparer ces ordresGarder mon choix\nFermer"
+    },
+    {
+      "mission": "H",
+      "elapsed": 348.09400000000096,
+      "report": "Conseil · Attendre\n\nR9 · Collines · Saturation 0.62\nR9 · Collines · Saturation 0.62\nR9 · Plateau · Saturation 0.62\n\nAttendre\n\n193 simulations · profondeur 1 · 293 ms · préfixes 8\n\nPlan évalué\n\nDécès estimés 0 (écart type 0) · déficit 1 · attente 0\n\nAlternative · Évacuer · Collines → École\nDécès 0 · déficit 1 · attente 0 · pertes de service 0 contre 0 · coûts 40 contre 0\n\nPréparer ces ordresGarder mon choix\nFermer"
+    },
+    {
+      "mission": "X",
+      "elapsed": 359.7899580000012,
+      "report": "Conseil · Pomper · Marché + Évacuer · Marché → École\n\nR2 · Marché · R1, 136 assistés\nR2 · Marché · R1, 136 assistés\n\nPomper · Marché + Évacuer · Marché → École\n\n192 simulations · profondeur 1 · 302 ms · préfixes 8\n\nPlan évalué\n\nDécès estimés 0 (écart type 0) · déficit 1.33 · attente 24\n\nAlternative · Évacuer · Bas-fond → École\nDécès 0 · déficit 1.58 · attente 24 · pertes de service 0.11 contre 0.11 · coûts 40 contre 90\n\nPréparer ces ordresGarder mon choix\nFermer"
+    }
+  ]
+}
